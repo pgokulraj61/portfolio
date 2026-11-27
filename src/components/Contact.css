@@ -1,0 +1,524 @@
+/* ==========================================================================
+   Contact Section Styles - Clean Social App Logos & Information
+   ========================================================================== */
+
+.contact-section {
+  position: relative;
+  min-height: 100vh;
+  padding: 110px 1.5rem 60px 1.5rem;
+  background-color: var(--color-bg-base);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Ambient Background Lighting */
+.contact-ambient-lights {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.contact-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(130px);
+  opacity: 0.22;
+  mix-blend-mode: screen;
+}
+
+.contact-orb.orb-left {
+  width: min(550px, 80vw);
+  height: min(550px, 80vw);
+  top: 20%;
+  left: -8%;
+  background: radial-gradient(circle, #00d2ff 0%, #2563eb 60%, transparent 80%);
+}
+
+.contact-orb.orb-right {
+  width: min(500px, 75vw);
+  height: min(500px, 75vw);
+  bottom: 12%;
+  right: -8%;
+  background: radial-gradient(circle, #a855f7 0%, #ec4899 60%, transparent 80%);
+}
+
+/* Container & Header */
+.contact-container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.contact-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.contact-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.35rem 0.95rem;
+  background: rgba(0, 210, 255, 0.08);
+  border: 1px solid rgba(0, 210, 255, 0.25);
+  border-radius: 9999px;
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  color: #38bdf8;
+  margin-bottom: 0.85rem;
+  box-shadow: 0 0 15px rgba(0, 210, 255, 0.1);
+}
+
+.contact-title {
+  font-family: var(--font-heading);
+  font-size: clamp(2.2rem, 4vw, 3.2rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--color-text-white);
+  margin-bottom: 0.75rem;
+}
+
+.contact-title-bar {
+  width: 70px;
+  height: 4px;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, #00d2ff 0%, #a855f7 100%);
+  box-shadow: 0 0 10px rgba(0, 210, 255, 0.5);
+  margin-bottom: 1rem;
+}
+
+.contact-subtitle {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  color: var(--color-text-secondary);
+  max-width: 600px;
+  line-height: 1.6;
+}
+
+/* ==========================================================================
+   Contact Details & Message Form Panel (Top)
+   ========================================================================== */
+
+.contact-content-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 2.25rem;
+  margin-bottom: 3.5rem;
+}
+
+.contact-info-panel,
+.contact-form-panel {
+  background: rgba(11, 17, 32, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 24px;
+  padding: 2.5rem;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  box-shadow: 
+    0 12px 35px -10px rgba(0, 0, 0, 0.55),
+    inset 0 1px 1px rgba(255, 255, 255, 0.08);
+}
+
+.panel-title {
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--color-text-white);
+  margin-bottom: 0.65rem;
+}
+
+.panel-desc {
+  font-size: 0.95rem;
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+/* Details list */
+.contact-details-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.contact-detail-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.detail-icon-circle {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgba(0, 210, 255, 0.12) 0%, rgba(124, 58, 237, 0.12) 100%);
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #38bdf8;
+  flex-shrink: 0;
+}
+
+.detail-meta {
+  display: block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-text-muted);
+  margin-bottom: 0.2rem;
+}
+
+.detail-link {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.detail-link:hover {
+  color: var(--color-blue-electric);
+}
+
+.detail-text {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  line-height: 1.4;
+}
+
+/* Message Form */
+.form-header {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 1.5rem;
+}
+
+.form-header-icon {
+  color: #38bdf8;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.form-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.form-input,
+.form-textarea {
+  width: 100%;
+  padding: 0.85rem 1.15rem;
+  background: rgba(15, 23, 42, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 12px;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: #ffffff;
+  transition: all 0.25s ease;
+  outline: none;
+}
+
+.form-input:focus,
+.form-textarea:focus {
+  border-color: rgba(56, 189, 248, 0.6);
+  box-shadow: 0 0 15px rgba(0, 210, 255, 0.2);
+  background: rgba(15, 23, 42, 0.85);
+}
+
+.form-textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.submit-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 0.9rem 1.75rem;
+  background: linear-gradient(135deg, #00d2ff 0%, #3b82f6 50%, #9333ea 100%);
+  border: none;
+  border-radius: 12px;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #ffffff;
+  cursor: pointer;
+  box-shadow: 0 4px 20px rgba(0, 210, 255, 0.25);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  margin-top: 0.5rem;
+}
+
+.submit-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(0, 210, 255, 0.4);
+}
+
+.submit-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.btn-spinner-icon {
+  animation: spinLoader 0.9s linear infinite;
+}
+
+@keyframes spinLoader {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Submission Success State */
+.submission-success {
+  text-align: center;
+  padding: 2rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.success-icon {
+  color: #10b981;
+  filter: drop-shadow(0 0 15px rgba(16, 185, 129, 0.4));
+  animation: popSuccess 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes popSuccess {
+  from {
+    transform: scale(0.6);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.submission-success h4 {
+  font-family: var(--font-heading);
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.submission-success p {
+  color: var(--color-text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  max-width: 440px;
+}
+
+.submission-success strong {
+  color: #38bdf8;
+}
+
+.send-another-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.4rem;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  color: #ffffff;
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  margin-top: 0.5rem;
+}
+
+.send-another-btn:hover {
+  background: rgba(0, 210, 255, 0.15);
+  border-color: #00d2ff;
+  color: #00d2ff;
+  transform: translateY(-2px);
+  box-shadow: 0 0 15px rgba(0, 210, 255, 0.2);
+}
+
+/* ==========================================================================
+   Clean & Glowing Social App Logos Dock (Positioned at Bottom)
+   ========================================================================== */
+
+.social-dock-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 3.5rem;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.social-dock-title {
+  font-family: var(--font-heading);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #38bdf8;
+  margin-bottom: 1.5rem;
+}
+
+.social-logos-dock {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.social-logo-tile {
+  position: relative;
+  width: 76px;
+  height: 76px;
+  border-radius: 22px;
+  background: rgba(11, 17, 32, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  box-shadow: 
+    0 10px 30px -5px rgba(0, 0, 0, 0.6),
+    inset 0 1px 1px rgba(255, 255, 255, 0.1);
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  gap: 0.25rem;
+}
+
+.logo-icon-svg {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease;
+}
+
+.social-logo-tile:hover .logo-icon-svg {
+  transform: scale(1.15);
+}
+
+.logo-tooltip {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  transition: color 0.25s ease;
+}
+
+.social-logo-tile:hover .logo-tooltip {
+  color: #ffffff;
+}
+
+/* Hover Lift */
+.social-logo-tile:hover {
+  transform: translateY(-8px) scale(1.06);
+}
+
+/* Brand Neon Glow Effects */
+.social-logo-tile.glow-github:hover {
+  border-color: #38bdf8;
+  box-shadow: 0 18px 45px -10px rgba(0, 0, 0, 0.8), 0 0 35px rgba(56, 189, 248, 0.45);
+}
+
+.social-logo-tile.glow-gmail:hover {
+  border-color: #ea4335;
+  box-shadow: 0 18px 45px -10px rgba(0, 0, 0, 0.8), 0 0 35px rgba(234, 67, 53, 0.45);
+}
+
+.social-logo-tile.glow-whatsapp:hover {
+  border-color: #25d366;
+  box-shadow: 0 18px 45px -10px rgba(0, 0, 0, 0.8), 0 0 35px rgba(37, 211, 102, 0.45);
+}
+
+.social-logo-tile.glow-instagram:hover {
+  border-color: #e1306c;
+  box-shadow: 0 18px 45px -10px rgba(0, 0, 0, 0.8), 0 0 35px rgba(225, 48, 108, 0.45);
+}
+
+.social-logo-tile.glow-linkedin:hover {
+  border-color: #0077b5;
+  box-shadow: 0 18px 45px -10px rgba(0, 0, 0, 0.8), 0 0 35px rgba(0, 119, 181, 0.45);
+}
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+
+.portfolio-footer {
+  text-align: center;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.footer-sub {
+  font-size: 0.8rem;
+  opacity: 0.75;
+}
+
+/* ==========================================================================
+   Responsive Breakpoints
+   ========================================================================== */
+
+@media (max-width: 960px) {
+  .contact-content-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .contact-section {
+    padding: 90px 1.25rem 50px 1.25rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .social-logos-dock {
+    gap: 1rem;
+  }
+
+  .social-logo-tile {
+    width: 66px;
+    height: 66px;
+  }
+
+  .contact-info-panel,
+  .contact-form-panel {
+    padding: 1.75rem 1.25rem;
+  }
+}

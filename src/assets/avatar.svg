@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1329" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#180e29" />
+    </linearGradient>
+
+    <!-- Aura Radial Gradient -->
+    <radialGradient id="auraGlow" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#00d2ff" stop-opacity="0.25" />
+      <stop offset="40%" stop-color="#7c3aed" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#0b1120" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Neon Rim Gradient -->
+    <linearGradient id="neonRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00d2ff" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+
+    <!-- Hair & Shading -->
+    <linearGradient id="hairGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#090d16" />
+    </linearGradient>
+
+    <!-- Skin / Face Gradient -->
+    <linearGradient id="skinGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fcd34d" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#d97706" stop-opacity="0.85" />
+    </linearGradient>
+
+    <!-- Clothes / Tech Suit -->
+    <linearGradient id="suitGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+
+    <!-- Tech Collar Glow -->
+    <linearGradient id="collarGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00d2ff" />
+      <stop offset="100%" stop-color="#a855f7" />
+    </linearGradient>
+  </defs>
+
+  <!-- Deep Background Circle -->
+  <rect width="400" height="400" fill="url(#bgGrad)" />
+  <circle cx="200" cy="200" r="180" fill="url(#auraGlow)" />
+
+  <!-- Abstract Grid/Tech Lines Behind Avatar -->
+  <g opacity="0.12" stroke="#38bdf8" stroke-width="1.2">
+    <circle cx="200" cy="200" r="160" fill="none" stroke-dasharray="4 8" />
+    <circle cx="200" cy="200" r="120" fill="none" />
+    <line x1="200" y1="20" x2="200" y2="380" stroke-dasharray="2 6" />
+    <line x1="20" y1="200" x2="380" y2="200" stroke-dasharray="2 6" />
+  </g>
+
+  <!-- Shoulders & Tech Suit -->
+  <path d="M 80 370 Q 130 280 200 280 Q 270 280 320 370 L 320 400 L 80 400 Z" fill="url(#suitGrad)" />
+  
+  <!-- Neon Collar Trim -->
+  <path d="M 155 285 Q 200 320 245 285" fill="none" stroke="url(#collarGlow)" stroke-width="3" stroke-linecap="round" filter="drop-shadow(0 0 6px #00d2ff)" />
+  <path d="M 200 315 L 200 370" fill="none" stroke="url(#neonRim)" stroke-width="2" stroke-linecap="round" opacity="0.7" />
+
+  <!-- Neck -->
+  <path d="M 175 220 L 175 275 Q 200 290 225 275 L 225 220 Z" fill="#b45309" opacity="0.75" />
+  <path d="M 178 225 L 178 270 Q 200 282 222 270 L 222 225 Z" fill="#d97706" opacity="0.6" />
+
+  <!-- Head / Face Silhouette -->
+  <path d="M 140 180 C 140 100 260 100 260 180 C 260 235 230 265 200 265 C 170 265 140 235 140 180 Z" fill="#e2e8f0" opacity="0.9" />
+
+  <!-- Hair / Modern Cut -->
+  <path d="M 135 165 C 130 115 165 75 205 75 C 245 75 268 95 268 140 C 255 130 235 135 220 130 C 190 120 170 145 135 165 Z" fill="url(#hairGrad)" />
+
+  <!-- Sleek Cyber/Glasses Silhouette -->
+  <g transform="translate(0, 5)">
+    <!-- Bridge -->
+    <rect x="195" y="172" width="10" height="3" fill="#38bdf8" />
+    <!-- Left Glass -->
+    <path d="M 152 166 L 192 166 C 192 186 182 192 162 192 C 152 192 152 178 152 166 Z" fill="#0f172a" stroke="#38bdf8" stroke-width="2.5" />
+    <!-- Right Glass -->
+    <path d="M 208 166 L 248 166 C 248 178 248 192 238 192 C 218 192 208 186 208 166 Z" fill="#0f172a" stroke="#a855f7" stroke-width="2.5" />
+    <!-- Glass Reflex Glow -->
+    <line x1="158" y1="172" x2="175" y2="186" stroke="#00d2ff" stroke-width="2" stroke-linecap="round" opacity="0.8" />
+    <line x1="214" y1="172" x2="231" y2="186" stroke="#c084fc" stroke-width="2" stroke-linecap="round" opacity="0.8" />
+  </g>
+
+  <!-- Gentle Smile / Chin Accent -->
+  <path d="M 188 228 Q 200 236 212 228" fill="none" stroke="#475569" stroke-width="2.5" stroke-linecap="round" />
+  <circle cx="200" cy="245" r="1.5" fill="#64748b" />
+
+  <!-- Tech Geometric Highlights -->
+  <circle cx="95" cy="120" r="3" fill="#00d2ff" opacity="0.8" />
+  <circle cx="310" cy="140" r="4" fill="#a855f7" opacity="0.8" />
+  <circle cx="290" cy="270" r="2.5" fill="#38bdf8" opacity="0.7" />
+  <circle cx="105" cy="250" r="2" fill="#c084fc" opacity="0.6" />
+
+  <!-- Outer Ring Accent -->
+  <circle cx="200" cy="200" r="192" fill="none" stroke="url(#neonRim)" stroke-width="3" opacity="0.65" stroke-dasharray="16 6 4 6" />
+</svg>
